@@ -18,81 +18,82 @@ The default chance is the odds of the drop occurring without the influence of th
 
 
 
-Mob | Default Chance | Looting Multiplier
--- | -- | --
-Allay | 20 | 1
-Axolotl | 20 *If blue, 100* | 1
-Bat | 10 | 2
-Bee | 20 | 2
-Blaze | 0.5 | 0.05
-Cat | 33 | 2
-Cave Spider | 0.5 | 1
-Chicken | 1 | 0.1
-Cod | 10 | 1
-Cow | 1 | 0.1
-Creeper* | ???* *If charged, 100* | ???*
-Dolphin | 33 | 2
-Donkey | 20 | 9
-Drowned | 5 | 2
-Elder Guardian | 100 | 0
-Ender Dragon | 100 | 0
-Enderman | 0.5 | 0.01
-Endermite | 10 | 1
-Evoker | 25 | 2
-Fox | 10 *If arctic, 20* | 0.4
-Frog | 20 | 1
-Ghast | 6.25 | 1.25
-Glow Squid | 5 | 1
-Goat | 1 *If screaming, 100* | 0.1
-Guardian | 0.5 | 0.1
-Hoglin | 3 | 2
-Horse | 27 | 1
-Husk  | 6 | 1
-Illusioner | 25 *n/a, creative-only* | 2 *n/a, creative-only*
-Iron Golem | 5 | 1.5
-Llama | 24 | 2
-Magma Cube | 0.5 | 0.1
-Mooshroom | 1 | 0.1
-Mule | 20 | 5
-Ocelot | 20 | 2
-Panda | 27 *If brown, 100** | 0.4
-Parrot | 25 | 2
-Phantom | 10 | 1
-Pig | 1 | 0.1
-Piglin | 4 | 1
-Piglin Brute | 10 | 1
-Pillager | 2.5 | 0.5
-Polar Bear | 20 | 5
-Pufferfish | 15 | 1
-Rabbit | 26 *If Toast, 100* | 5
-Ravager | 25 | 2
-Salmon | 10 | 1
-Sheep | 1.75 *If jeb_ Sheep, 100** | 0.25
-Shulker | 5 | 1
-Silverfish | 5 | 1
-Skeleton* | ???* | ???*
-Skeleton Horse | 20 | 5
-Slime | 0.5 | 0.1
-Snow Golem | 5 | 1
-Spider | 0.5 | 0.1
-Squid | 5 | 1
-Stray | 6 | 5
-Strider | 10 | 5
-Tadpole | 10 | 1
-Trader Llama | 24 | 7
-Tropical Fish | 10 | 1
-Turtle | 10 | 1
-Vex | 10 | 1
-Villager | 100 | 0
-Vindicator | 5 | 1.5
-Wandering Trader | 100 | 0
-Warden | 100 | 0
-Witch | 0.5 | 0.1
-Wither | 100 | 0
-Wither Skeleton | ??? | ???
-Wolf | 20 | 1
-Zoglin | 20 | 5
-Zombie* | ???* | ???*
-Zombie Horse | 100 *n/a, creative-only* | 0 *n/a, creative-only*
-Zombie Villager | 50 | 2
-Zombified Piglin | 0.5 | 0.1
+Mob | Default Chance | Looting Multiplier | Note
+-- | -- | -- | --
+Allay | .20 | .01 | 
+Axolotl | .20 | .01 | Will drop depending on its variant. The blue axolotl has a 100% chance of dropping its head.
+Bat | .10 | .02 | 
+Bee | .20 | .02 | Will drop depending on its variant.
+Blaze | .005 | .0005 | 
+Cat | .33 | .02 | Will drop depending on its variant.
+Cave Spider | .005 | .01 | 
+Chicken | .01 | .001 | 
+Cod | .10 | .01 | 
+Cow | .01 | .001 | 
+Creeper* | .005 | .001 | Based on Witch drop rates; can be crafted into custom player head and back
+Charged Creeper | 1.00 | 0 | 
+Dolphin | .33 | .02 | 
+Donkey | .20 | .09 | 
+Drowned | .05 | .02 | 
+Elder Guardian | 1.00 | 0 | 
+Ender Dragon | 1.00 | 0 | 
+Enderman | .005 | .0001 | 
+Endermite | .10 | .01 | 
+Evoker | .25 | .02 | 
+Fox | .10 | .004 | Will drop depending on its variant. The arctic fox has a 20% default chance instead of 10%.
+Frog | .20 | .01 | Will drop depending on its variant.
+Ghast | .0625 | .0125 | When it drops a head, 90% of the time it will be a normal Ghast, and a Screaming Ghast the other 10% of the time
+Glow Squid | .05 | .01 | 
+Goat | .01 | .001 | Will drop depending on its variant. The screaming goat has a 100% chance of dropping its head.
+Guardian | .005 | .001 | 
+Hoglin | .03 | .02 | 
+Horse | .27 | .01 | Will drop depending on its variant.
+Husk  | .06 | .01 | 
+Illusioner | n/a | n/a | Creative Only
+Iron Golem | .05 | .015 | 
+Llama | .24 | .02 | Will drop depending on its variant.
+Magma Cube | .005 | .001 | 
+Mooshroom | .01 | .001 | Will drop depending on its variant.
+Mule | .20 | .05 | 
+Ocelot | .20 | .02 | 
+Panda | .27 | .004 | Will drop depending on its variant. The brown panda has a 100% chance of dropping its head.
+Parrot | .25 | .02 | Will drop depending on its variant.
+Phantom | .10 | .01 | 
+Pig | .01 | .001 | 
+Piglin | .04 | .01 | 
+Piglin Brute | .10 | .01 | 
+Pillager | .025 | .005 | 
+Polar Bear | .20 | .05 | 
+Pufferfish | .15 | .01 | 
+Rabbit | .26 | .05 | Will drop depending on its variant. The Toast Rabbit has a 100% chance of dropping its head.
+Ravager | .25 | .02 | 
+Salmon | .10 | .01 | 
+Sheep | .0175 | .0025 | Will drop depending on its variant. The jeb_ Sheep has a 100% chance of dropping its head.
+Shulker | .05 | .01 | Will drop depending on its variant.
+Silverfish | .05 | .01 | 
+Skeleton* | .005* | .001* | Based on Spider drop rates; can be crafted into custom player head and back
+Skeleton Horse | .20 | .05 | 
+Slime | .005 | .001 | 
+Snow Golem | .05 | .01 | 
+Spider | .005 | .001 | 
+Squid | .05 | .01 | 
+Stray | .06 | .05 | 
+Strider | .10 | .05 | When it drops a head, 90% of the time it will be a normal Strider, and a Shivering Strider the other 10% of the time
+Tadpole | .10 | .01 | 
+Trader Llama | .24 | .07 | Will drop depending on its variant.
+Tropical Fish | .10 | .01 | 
+Turtle | .10 | .01 | 
+Vex | .10 | .01 | 
+Villager | 1.00 | 0 | Will drop depending on its variant. If employed, drops according to profession. If unemployed, drops according to biome
+Vindicator | .05 | .015 | 
+Wandering Trader | 1.00 | 0 | 
+Warden | 1.00 | 0 | 
+Witch | .005 | .001 | 
+Wither | 1.00 | 0 | 50% of the time it will be a normal Wither, and an Invulnerable Wither the other 50% of the time
+Wither Skeleton | .025 | .02 | Same drops as vanilla; can be crafted into custom player head and back
+Wolf | .20 | .01 | 
+Zoglin | .20 | .05 | 
+Zombie* | .005 | .001 | Based on Spider drop rates; can be crafted into custom player head and back
+Zombie Horse | n/a | n/a | Creative Only
+Zombie Villager | .50 | .02 | Will drop depending on its variant like the Villager. Due to current Bedrock Edition limitations, will only drop based on biome, not profession.
+Zombified Piglin | .005 | .001 | 
