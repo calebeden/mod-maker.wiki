@@ -1,4 +1,5 @@
 # How to obtain the custom player heads
+All of the heads are also available in creative under the helmets category, or by searching. Below details instructions for obtaining them in survival.
 ### In the Microblocks Add-On
 Here is how it works in the original Vanilla Tweaks datapack that inspired this one (as of Minecraft 1.19 / pack version 1.7.0) :
 * The first 1 to 4 slots  sell player heads. You can buy 1 of the heads for 1 emerald each. You complete 3 of each trade before it locks out. There are 27 total options in this category.
