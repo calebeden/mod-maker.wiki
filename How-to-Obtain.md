@@ -37,7 +37,7 @@ Dolphin | .33 | .02 |
 Donkey | .20 | .09 | 
 Drowned | .05 | .02 | 
 Elder Guardian | 1.00 | 0 | 
-Ender Dragon | 1.00 | 0 | 
+Ender Dragon | -- | -- | The Ender Dragon is special. Since it doesn't die as soon as you deal the final blow, you cannot really make it drop loot. But I figure since dragon heads are fairly common in the end, it's fine to not mess with it.
 Enderman | .005 | .0001 | 
 Endermite | .10 | .01 | 
 Evoker | .25 | .02 | 
