@@ -69,8 +69,8 @@ Pufferfish | .15 | .01 |
 Rabbit | .26 | .05 | Will drop depending on its variant. The Toast Rabbit has a 100% chance of dropping its head.
 Ravager | .25 | .02 | 
 Salmon | .10 | .01 | 
-Sheep | .0175 | .0025 | Will drop depending on its variant. The jeb_ Sheep has a 100% chance of dropping its head.
-Shulker | .05 | .01 | Will drop depending on its variant.
+Sheep | .0175 | .0025 | Will drop depending on its color. The jeb_ Sheep has a 100% chance of dropping its head.
+Shulker | .05 | .01 | Will drop depending on its color.
 Silverfish | .05 | .01 | 
 Skeleton* | .005* | .001* | Based on Spider drop rates; can be crafted into custom player head and back
 Skeleton Horse | .20 | .05 | 
