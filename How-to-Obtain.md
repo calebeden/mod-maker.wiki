@@ -1,15 +1,10 @@
 # How to obtain the custom player heads
-All of the heads are also available in creative under the helmets category, or by searching. Below details instructions for obtaining them in survival.
-### In the Microblocks Add-On
-Here is how it works in the original Vanilla Tweaks datapack that inspired this one (as of Minecraft 1.19 / pack version 1.7.0) :
-* The first 1 to 4 slots  sell player heads. You can buy 1 of the heads for 1 emerald each. You complete 3 of each trade before it locks out. There are 27 total options in this category.
-* The next 15 to 20 slots sell mini blocks. You can buy 8 of the microblocks for an emerald and the full block. You can only complete 1 of each trade before it locks out. There are 182 total options in this category.
-* After the above two categories, the wandering trader’s vanilla trades appear as normal. 
+All of the heads are also available in creative under the helmets category, or by searching. Below details instructions for obtaining them in survival (as of Minecraft 1.19.10 / pack version 1.0.0).
 
-Here is how it works in my Microblocks add-on (as of Minecraft 1.19.0 / pack version X.X.X):
+## In the Microblocks Add-On
 * Up to 5 slots may be filled with seasonal microblocks. You can buy 1 of the microblocks or heads for 1 diamond each. You can complete 3 of each trade before it locks out. The number of options in this category depends on the date.
 * The next slot sells player heads. You can buy 1 of the heads for 1 diamond each. You can complete 3 of this trade before it locks out. There are 7 total options in this category. 
-* The next ABC to XYZ (10%) slots sell microblocks. You can buy 8*************STACKABLE PROBLEM of the microblocks for an emerald and the full block. You can only complete 1 of each trade before it locks out. There are 380 total options in this category. 
+* The next several slots sell microblocks, with the number of slots equivalent to ceil(num_options/10). You can buy 8*************STACKABLE PROBLEM of the microblocks for an emerald and the full block. You can only complete 1 of each trade before it locks out. There are 381 total options in this category. 
 * After the above three categories, the wandering trader’s vanilla trades appear as normal. 
 
 ### In the Mob Heads Add-On
