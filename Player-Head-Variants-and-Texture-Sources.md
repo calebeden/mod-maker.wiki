@@ -510,7 +510,7 @@ The following is the list of available player heads and the source I used for th
   * [Black and White](https://minecraft-heads.com/custom-heads/animals/6813-rabbit-black-white)
   * [Cream](https://minecraft-heads.com/custom-heads/animals/3932-golden-rabbit)
   * [Salt and Pepper](https://minecraft-heads.com/custom-heads/animals/3933-rabbit)
-  * [Toast](https://minecraft-heads.com/custom-heads/animals/49680-toast-rabbit)
+  * [*Toast*](https://minecraft-heads.com/custom-heads/animals/49680-toast-rabbit)
 * [Ravager](https://minecraft-heads.com/custom/monsters/28196-ravager)
 * [Salmon](https://minecraft-heads.com/custom-heads/animals/17899-salmon)
 * Sheep
@@ -530,7 +530,7 @@ The following is the list of available player heads and the source I used for th
   * [Light Blue](https://minecraft-heads.com/custom-heads/animals/3901-sheep-light-blue)
   * [Purple](https://minecraft-heads.com/custom/animals/3908-sheep-purple)
   * [Magenta](https://minecraft-heads.com/custom/animals/3900-sheep-magenta)
-  * [jeb_](https://minecraft-heads.com/custom-heads/animals/12357-sheep-rainbow)*
+  * [*jeb_*](https://minecraft-heads.com/custom-heads/animals/12357-sheep-rainbow)*
 * [Shulker](https://minecraft-heads.com/custom-heads/monsters/38317-shulker)
   * [White](https://minecraft-heads.com/custom-heads/monsters/6436-shulker-white)
   * [Light Gray](https://minecraft-heads.com/custom-heads/monsters/6437-shulker-light-gray)
