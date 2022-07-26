@@ -61,10 +61,10 @@ Piglin Brute | .10 | .01 |
 Pillager | .025 | .005 | 
 Polar Bear | .20 | .05 | 
 Pufferfish | .15 | .01 | 
-Rabbit | .26 | .05 | Will drop depending on its variant. The Toast Rabbit has a 100% chance of dropping its head.
+Rabbit | .26 | .05 | Will drop depending on its variant. The Toast Rabbit is available in creative.
 Ravager | .25 | .02 | 
 Salmon | .10 | .01 | 
-Sheep | .0175 | .0025 | Will drop depending on its color. The jeb_ Sheep has a 100% chance of dropping its head.
+Sheep | .0175 | .0025 | Will drop depending on its color. The jeb_ Sheep is available in creative.
 Shulker | .05 | .01 | Will drop depending on its color.
 Silverfish | .05 | .01 | 
 Skeleton* | .005* | .001* | Based on Spider drop rates; can be crafted into custom player head and back
