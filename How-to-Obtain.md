@@ -19,7 +19,7 @@ Mob | Default Chance | Looting Multiplier | Note
 Allay | .20 | .01 | 
 Axolotl | .20 | .01 | Will drop depending on its variant. The blue axolotl has a 100% chance of dropping its head.
 Bat | .10 | .02 | 
-Bee | .20 | .02 | Will drop depending on its variant.
+Bee | .20 | .02 | Will drop depending on if it has nectar. 50% of the time it will be a regular Bee Head, and an Angry Bee Head the other 50% of the time.
 Blaze | .005 | .0005 | 
 Cat | .33 | .02 | Will drop depending on its variant.
 Cave Spider | .005 | .01 | 
