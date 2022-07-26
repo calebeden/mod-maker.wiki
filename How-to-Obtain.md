@@ -91,5 +91,5 @@ Wolf | .20 | .01 |
 Zoglin | .20 | .05 | 
 Zombie* | .005 | .001 | Based on Spider drop rates; can be crafted into custom player head and back
 Zombie Horse* | .20 | .05 | Creative only but added drop in case for mapmaking
-Zombie Villager | .50 | .02 | Will drop depending on its variant like the Villager. Due to current Bedrock Edition limitations, will only drop based on biome, not profession.
+Zombie Villager | .50 | .02 | Will drop depending on its variant like the Villager.
 Zombified Piglin | .005 | .001 | 
