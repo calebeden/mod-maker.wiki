@@ -1,8 +1,8 @@
 # Texture Sources
-The following is the list of available player heads and the source I used for the texture. Please note that slight changes have been made to several of the following textures in order to be more consistent with the rest of the add-on. Microblocks in italics are unobtainable in survival.
+The following is the list of available player heads and the source I used for the texture. Please note that slight changes have been made to several of the following textures in order to be more consistent with the rest of the add-on. Those in italics are unobtainable in survival.
 ### Microblocks
 * [*Allow*](https://minecraft-heads.com/custom-heads/decoration/21520-allow)
-* [Amethyst Block](https://minecraft-heads.com/custom-heads/blocks/41089-amethyst-block)
+* [Amethyst, Block of](https://minecraft-heads.com/custom-heads/blocks/41089-amethyst-block)
 * [*Amethyst, Budding*](https://minecraft-heads.com/custom-heads/blocks/41087-budding-amethyst-block)
 * [Ancient Debris](https://minecraft-heads.com/custom-heads/blocks/34771-ancient-debris)
 * [Andesite](https://minecraft-heads.com/custom-heads/blocks/29444-andesite)
@@ -19,7 +19,7 @@ The following is the list of available player heads and the source I used for th
 * [Basalt, Smooth](https://minecraft-heads.com/custom-heads/blocks/48926-smooth-basalt)
 * [Beacon](https://minecraft-heads.com/custom-heads/decoration/48918-beacon)
 * [*Bedrock*](https://minecraft-heads.com/custom-heads/blocks/147-bedrock)
-* [Bee Hive](https://minecraft-heads.com/custom-heads/decoration/31289-bee-hive-honey-filled)
+* [Beehive](https://minecraft-heads.com/custom-heads/decoration/31289-bee-hive-honey-filled)
 * [Bee Nest](https://minecraft-heads.com/custom-heads/decoration/35425-bee-nest-honey-filled)
 * [Bell](https://minecraft-heads.com/custom-heads/decoration/23957-bell)
 * [Blackstone](https://minecraft-heads.com/custom-heads/blocks/36111-blackstone)
@@ -38,12 +38,13 @@ The following is the list of available player heads and the source I used for th
 * [*Camera*](https://minecraft-heads.com/custom-heads/decoration/259-camera)
 * [Cauldron](https://minecraft-heads.com/custom/decoration/988-cauldron)
 * [Chest](https://minecraft-heads.com/custom-heads/decoration/227-chest)
+* [Chest, Ender](https://minecraft-heads.com/custom-heads/decoration/228-ender-chest)
 * Chest, Trapped - I made myself using the chest texture
 * [Chorus Flower](https://minecraft-heads.com/custom-heads/plants/1942-chorus-flower)
 * [*Chorus Flower, Dead*](https://minecraft-heads.com/custom-heads/plants/52960-chorus-flower-dead)
 * [*Chorus Plant*](https://minecraft-heads.com/custom-heads/plants/52961-chorus-plant)
 * [Clay](https://minecraft-heads.com/custom/blocks/1112-clay)
-* [Coal Block](https://minecraft-heads.com/custom-heads/blocks/29482-coal-block)
+* [Coal, Block of](https://minecraft-heads.com/custom-heads/blocks/29482-coal-block)
 * [Cobblestone](https://minecraft-heads.com/custom-heads/blocks/29442-cobblestone)
 * [Cobblestone, Mossy](https://minecraft-heads.com/custom-heads/blocks/29438-mossy-cobblestone)
 * [*Command Block, Chain*](https://minecraft-heads.com/custom-heads/decoration/13984-command-block-chain)
@@ -112,7 +113,7 @@ The following is the list of available player heads and the source I used for th
 * [Deepslate Tiles](https://minecraft-heads.com/custom-heads/blocks/52899-deepslate-tiles)
 * [Deepslate Tiles, Cracked](https://minecraft-heads.com/custom-heads/blocks/52898-cracked-deepslate-tiles)
 * [*Deny*](https://minecraft-heads.com/custom-heads/decoration/21519-deny)
-* [Diamond Block](https://minecraft-heads.com/custom-heads/blocks/25059-diamond-block)
+* [Diamond, Block of](https://minecraft-heads.com/custom-heads/blocks/25059-diamond-block)
 * [Diorite](https://minecraft-heads.com/custom-heads/blocks/29440-diorite)
 * [Diorite, Polished](https://minecraft-heads.com/custom-heads/blocks/29435-polished-diorite)
 * [Dirt](https://minecraft-heads.com/custom-heads/blocks/764-dirt)
@@ -121,11 +122,10 @@ The following is the list of available player heads and the source I used for th
 * [Dirt Path](https://minecraft-heads.com/custom-heads/blocks/52313-dirt-path)
 * [Dispenser](https://minecraft-heads.com/custom-heads/decoration/22964-dispenser)
 * [*Dragon Egg*](https://minecraft-heads.com/custom-heads/decoration/6071-dragon-egg)
-* [Dried Kelp](https://minecraft-heads.com/custom-heads/decoration/18097-dried-kelp-block)
+* [Dried Kelp Block](https://minecraft-heads.com/custom-heads/decoration/18097-dried-kelp-block)
 * [Dripstone Block](https://minecraft-heads.com/custom-heads/blocks/41093-dripstone-block)
 * [Dropper](https://minecraft-heads.com/custom-heads/decoration/232-dropper)
-* [Emerald Block](https://minecraft-heads.com/custom-heads/blocks/26967-emerald-block)
-* [Chest, Ender](https://minecraft-heads.com/custom-heads/decoration/228-ender-chest)
+* [Emerald, Block of](https://minecraft-heads.com/custom-heads/blocks/26967-emerald-block)
 * [*End Portal*](https://minecraft-heads.com/custom-heads/decoration/18384-endportal-frame)
 * [End Stone](https://minecraft-heads.com/custom-heads/blocks/29455-end-stone)
 * [End Stone Bricks](https://minecraft-heads.com/custom-heads/blocks/29454-end-stone-bricks)
@@ -135,25 +135,25 @@ The following is the list of available player heads and the source I used for th
 * [Furnace](https://minecraft-heads.com/custom-heads/decoration/13982-burning-furnace)
 * [Furnace, Blast](https://minecraft-heads.com/custom/decoration/23852-burning-blast-furnace)
 * Glass - I made all of the glass, stained glass, and tinted glass myself
-* Glass, Stained Black
-* Glass, Stained Blue
-* Glass, Stained Brown
-* Glass, Stained Cyan
-* Glass, Stained Gray
-* Glass, Stained Green
-* Glass, Stained Light Blue
-* Glass, Stained Light Gray
-* Glass, Stained Lime
-* Glass, Stained Magenta
-* Glass, Stained Orange
-* Glass, Stained Pink
-* Glass, Stained Purple
-* Glass, Stained Red
-* Glass, Stained White
-* Glass, Stained Yellow
+* Glass, Stained, Black
+* Glass, Stained, Blue
+* Glass, Stained, Brown
+* Glass, Stained, Cyan
+* Glass, Stained, Gray
+* Glass, Stained, Green
+* Glass, Stained, Light Blue
+* Glass, Stained, Light Gray
+* Glass, Stained, Lime
+* Glass, Stained, Magenta
+* Glass, Stained, Orange
+* Glass, Stained, Pink
+* Glass, Stained, Purple
+* Glass, Stained, Red
+* Glass, Stained, White
+* Glass, Stained, Yellow
 * Glass, Tinted
 * [Glowstone](https://minecraft-heads.com/custom-heads/blocks/29461-glowstone)
-* [Gold Block](https://minecraft-heads.com/custom-heads/blocks/25058-gold-block)
+* [Gold, Block of](https://minecraft-heads.com/custom-heads/blocks/25058-gold-block)
 * [Granite](https://minecraft-heads.com/custom-heads/blocks/29439-granite)
 * [Granite, Polished](https://minecraft-heads.com/custom-heads/blocks/29434-polished-granite)
 * [Grass Block](https://minecraft-heads.com/custom-heads/blocks/17006-grass-block-alpha)
@@ -165,19 +165,19 @@ The following is the list of available player heads and the source I used for th
 * [Hopper](https://minecraft-heads.com/custom-heads/decoration/29490-hopper)
 * [Hyphae, Crimson](https://minecraft-heads.com/custom-heads/blocks/36277-crimson-hyphae)
 * [Hyphae, Stripped Crimson](https://minecraft-heads.com/custom-heads/blocks/36274-stripped-crimson-stem)
-* [Hyphae, Stripped Wart](https://minecraft-heads.com/custom-heads/blocks/36275-stripped-warped-stem)
+* [Hyphae, Stripped Warped](https://minecraft-heads.com/custom-heads/blocks/36275-stripped-warped-stem)
 * [Hyphae, Warped](https://minecraft-heads.com/custom-heads/blocks/36276-warped-hyphae)
 * [Ice](https://minecraft-heads.com/custom-heads/blocks/18245-ice)
 * [Ice, Blue](https://minecraft-heads.com/custom-heads/blocks/21530-blue-ice)
 * [Ice, Packed](https://minecraft-heads.com/custom-heads/blocks/29472-packed-ice)
-* [Iron Block](https://minecraft-heads.com/custom-heads/blocks/99-iron-block)
+* [Iron, Block of](https://minecraft-heads.com/custom-heads/blocks/99-iron-block)
 * [Jack o’ Lantern](https://minecraft-heads.com/custom-heads/plants/29999-jack-olantern)
 * [*Jigsaw Block*](https://minecraft-heads.com/custom-heads/decoration/24852-jigsaw-block)
 * [Jukebox](https://minecraft-heads.com/custom-heads/decoration/17104-jukebox)
-* [Lapis Lazuli Block](https://minecraft-heads.com/custom-heads/blocks/29480-lapis-lazuli-block)
+* [Lapis Lazuli, Block of](https://minecraft-heads.com/custom-heads/blocks/29480-lapis-lazuli-block)
 * [Leaves, Acacia](https://minecraft-heads.com/custom-heads/plants/29431-acacia-leaves)
 * [Leaves, Azalea](https://minecraft-heads.com/custom-heads/plants/42591-azalea-leaves)
-* [Leaves, Azalea, Flowered](https://minecraft-heads.com/custom-heads/plants/42590-azalea-leaves-with-flowers)
+* [Leaves, Azalea, Flowering](https://minecraft-heads.com/custom-heads/plants/42590-azalea-leaves-with-flowers)
 * [Leaves, Birch](https://minecraft-heads.com/custom-heads/plants/29430-birch-leaves)
 * Leaves, Dark Oak - see oak leaves
 * [Leaves, Jungle](https://minecraft-heads.com/custom-heads/plants/29428-jungle-leaves)
@@ -215,12 +215,12 @@ The following is the list of available player heads and the source I used for th
 * [Mushroom Block, Red](https://minecraft-heads.com/custom-heads/blocks/6079-mushroom-block)
 * [Mushroom Stem Block](https://minecraft-heads.com/custom-heads/blocks/2084-white-mushroom-block)
 * [Mycelium](https://minecraft-heads.com/custom-heads/blocks/17003-mycelium)
-* [Nether Brick, Chiseled](https://minecraft-heads.com/custom-heads/blocks/35711-chiseled-nether-brick)
-* [Nether Brick Block](https://minecraft-heads.com/custom-heads/blocks/29459-nether-bricks)
-* [Nether Brick Block, Red](https://minecraft-heads.com/custom-heads/blocks/29457-red-nether-bricks)
+* [Nether Bricks, Chiseled](https://minecraft-heads.com/custom-heads/blocks/35711-chiseled-nether-brick)
+* [Nether Bricks](https://minecraft-heads.com/custom-heads/blocks/29459-nether-bricks)
+* [Nether Bricks, Red](https://minecraft-heads.com/custom-heads/blocks/29457-red-nether-bricks)
 * [Nether Bricks, Cracked](https://minecraft-heads.com/custom-heads/blocks/43059-cracked-nether-bricks)
 * [*Nether Reactor Core*](https://minecraft-heads.com/custom-heads/decoration/19517-nether-reactor-core)
-* [Netherite Block](https://minecraft-heads.com/custom-heads/blocks/34773-netherite-block)
+* [Netherite, Block of](https://minecraft-heads.com/custom-heads/blocks/34773-netherite-block)
 * [Netherrack](https://minecraft-heads.com/custom-heads/blocks/29460-netherrack)
 * [Note Block](https://minecraft-heads.com/custom-heads/decoration/1104-note-block)
 * [Nylium, Crimson](https://minecraft-heads.com/custom-heads/blocks/34758-crimson-nylium)
@@ -248,14 +248,14 @@ The following is the list of available player heads and the source I used for th
 * [Ore, Redstone](https://minecraft-heads.com/custom-heads/blocks/48929-redstone-ore)
 * [Piston](https://minecraft-heads.com/custom-heads/decoration/17113-piston)
 * [Piston, Sticky](https://minecraft-heads.com/custom-heads/decoration/18350-sticky-piston)
-* [Planks, Acacia Wood](https://minecraft-heads.com/custom-heads/blocks/29423-acacia-planks)
-* [Planks, Birch Wood](https://minecraft-heads.com/custom-heads/blocks/29416-birch-planks)
+* [Planks, Acacia](https://minecraft-heads.com/custom-heads/blocks/29423-acacia-planks)
+* [Planks, Birch](https://minecraft-heads.com/custom-heads/blocks/29416-birch-planks)
 * [Planks, Crimson](https://minecraft-heads.com/custom-heads/blocks/34749-crimson-planks)
-* [Planks, Dark Oak Wood](https://minecraft-heads.com/custom-heads/blocks/29388-dark-oak-planks)
-* [Planks, Jungle Wood](https://minecraft-heads.com/custom-heads/blocks/29409-jungle-planks)
-* [Planks, Mangrove Wood](https://minecraft-heads.com/custom-heads/blocks/51610-mangrove-planks)
-* [Planks, Oak Wood](https://minecraft-heads.com/custom-heads/blocks/29395-oak-planks)
-* [Planks, Spruce Wood](https://minecraft-heads.com/custom-heads/blocks/29402-spruce-planks)
+* [Planks, Dark Oak](https://minecraft-heads.com/custom-heads/blocks/29388-dark-oak-planks)
+* [Planks, Jungle](https://minecraft-heads.com/custom-heads/blocks/29409-jungle-planks)
+* [Planks, Mangrove](https://minecraft-heads.com/custom-heads/blocks/51610-mangrove-planks)
+* [Planks, Oak](https://minecraft-heads.com/custom-heads/blocks/29395-oak-planks)
+* [Planks, Spruce](https://minecraft-heads.com/custom-heads/blocks/29402-spruce-planks)
 * [Planks, Warped](https://minecraft-heads.com/custom-heads/blocks/34745-warped-planks)
 * [Podzol](https://minecraft-heads.com/custom-heads/blocks/26539-podzol-block)
 * [Prismarine](https://minecraft-heads.com/custom-heads/blocks/1061-prismarine)
@@ -265,15 +265,15 @@ The following is the list of available player heads and the source I used for th
 * [Pumpkin, Carved](https://minecraft-heads.com/custom-heads/plants/30000-carved-pumpkin)
 * [Purpur Block](https://minecraft-heads.com/custom-heads/blocks/1940-purpur-block)
 * [Purpur Pillar](https://minecraft-heads.com/custom-heads/blocks/1941-purpur-pillar)
-* [Quartz, Chiseled](https://minecraft-heads.com/custom-heads/blocks/26911-chiseled-quartz)
-* [Quartz, Smooth](https://minecraft-heads.com/custom-heads/blocks/29855-smooth-quartz)
-* [Quartz, Block of](https://minecraft-heads.com/custom-heads/blocks/1156-quartz-block)
+* [Quartz Block, Chiseled](https://minecraft-heads.com/custom-heads/blocks/26911-chiseled-quartz)
+* [Quartz Block, Pillar](https://minecraft-heads.com/custom-heads/blocks/29464-quartz-pillar)
 * [Quartz Bricks](https://minecraft-heads.com/custom-heads/blocks/35707-quartz-bricks)
-* [Quartz Pillar](https://minecraft-heads.com/custom-heads/blocks/29464-quartz-pillar)
+* [Quartz, Block of](https://minecraft-heads.com/custom-heads/blocks/1156-quartz-block)
+* [Quartz, Smooth](https://minecraft-heads.com/custom-heads/blocks/29855-smooth-quartz)
 * Raw Copper, Block of - The website I sourced the rest of these doesn't currently have great raw ore block options, so I used the Raw Copper, Gold, and Iron textures that the Vanilla Tweaks datapack uses
 * Raw Gold, Block of 
 * Raw Iron, Block of 
-* [Redstone Block](https://minecraft-heads.com/custom-heads/blocks/26913-redstone-block)
+* [Redstone, Block of](https://minecraft-heads.com/custom-heads/blocks/26913-redstone-block)
 * [Redstone Lamp](https://minecraft-heads.com/custom-heads/decoration/18265-redstone-lamp-on)
 * [Respawn Anchor](https://minecraft-heads.com/custom-heads/decoration/35394-respawn-anchor-full)
 * [Sand](https://minecraft-heads.com/custom-heads/blocks/14378-sand)
@@ -289,7 +289,7 @@ The following is the list of available player heads and the source I used for th
 * [Scaffolding](https://minecraft-heads.com/custom-heads/decoration/25189-scaffolding) - I added transparency
 * [Sculk](https://minecraft-heads.com/custom-heads/blocks/41422-sculk-block)
 * [Sculk Catalyst](https://minecraft-heads.com/custom-heads/decoration/48370-sculk-catalyst)
-* [*Sculk Shrieker*](https://minecraft-heads.com/custom-heads/blocks/50750-sculk-shrieker)
+* [Sculk Shrieker](https://minecraft-heads.com/custom-heads/blocks/50750-sculk-shrieker)
 * [Sea Lantern](https://minecraft-heads.com/custom-heads/blocks/153-sea-lantern)
 * [Shroomlight](https://minecraft-heads.com/custom-heads/blocks/34767-shroomlight)
 * [Shulker Box](https://minecraft-heads.com/custom-heads/decoration/13970-shulker-box-undyed)
@@ -311,7 +311,6 @@ The following is the list of available player heads and the source I used for th
 * [Shulker Box, Yellow](https://minecraft-heads.com/custom-heads/decoration/13968-shulker-box-yellow)
 * [Slime Block](https://minecraft-heads.com/custom-heads/blocks/1158-slime-block)
 * [Smoker](https://minecraft-heads.com/custom/decoration/24103-burning-smoker)
-* [Smooth Stone](https://minecraft-heads.com/custom-heads/blocks/1098-smooth-stone)
 * [Snow Block](https://minecraft-heads.com/custom-heads/blocks/1099-snow-block)
 * [Soul Sand](https://minecraft-heads.com/custom-heads/blocks/29462-soul-sand)
 * [Soul Soil](https://minecraft-heads.com/custom/blocks/34762-soul-soil)
@@ -319,13 +318,14 @@ The following is the list of available player heads and the source I used for th
 * [Sponge, Wet](https://minecraft-heads.com/custom-heads/blocks/29470-wet-sponge)
 * [Stem, Crimson](https://minecraft-heads.com/custom-heads/blocks/34751-crimson-stem)
 * [Stem, Stripped Crimson](https://minecraft-heads.com/custom-heads/blocks/34750-crimson-stem-stripped)
-* [Stem, Stripped Wart](https://minecraft-heads.com/custom-heads/blocks/34746-stripped-warped-stem)
+* [Stem, Stripped Warped](https://minecraft-heads.com/custom-heads/blocks/34746-stripped-warped-stem)
 * [Stem, Warped](https://minecraft-heads.com/custom-heads/blocks/34747-warped-stem)
 * [Stone](https://minecraft-heads.com/custom-heads/blocks/8656-stone)
 * [Stone Bricks](https://minecraft-heads.com/custom-heads/blocks/26914-stone-bricks)
 * [Stone Bricks, Chiseled](https://minecraft-heads.com/custom-heads/blocks/6458-chiseled-stonebrick)
 * [Stone Bricks, Cracked](https://minecraft-heads.com/custom-heads/blocks/29441-cracked-stone-bricks)
 * [Stone Bricks, Mossy](https://minecraft-heads.com/custom-heads/blocks/8658-mossy-stone-bricks)
+* [Stone, Smooth](https://minecraft-heads.com/custom-heads/blocks/1098-smooth-stone)
 * [Stonecutter](https://minecraft-heads.com/custom/decoration/24759-stonecutter)
 * [*Stonecutter, Legacy*](https://minecraft-heads.com/custom/decoration/22805-stonecutter)
 * [*Structure Block (Corner)*](https://minecraft-heads.com/custom-heads/decoration/13988-structure-block-corner)
@@ -337,28 +337,28 @@ The following is the list of available player heads and the source I used for th
 * [Table, Enchanting](https://minecraft-heads.com/custom-heads/decoration/763-enchantment-table)
 * [Table, Fletching](https://minecraft-heads.com/custom/decoration/24176-fletching-table)
 * [Table, Smithing](https://minecraft-heads.com/custom/decoration/24175-smithing-table)
-* [Target Block](https://minecraft-heads.com/custom-heads/decoration/1678-target)
+* [Target](https://minecraft-heads.com/custom-heads/decoration/1678-target)
 * [Terracotta](https://minecraft-heads.com/custom-heads/blocks/1114-terracotta)
 * [Terracotta, Black](https://minecraft-heads.com/custom-heads/blocks/1115-terracotta-black)
 * [Terracotta, Blue](https://minecraft-heads.com/custom-heads/blocks/1116-terracotta-blue)
 * [Terracotta, Brown](https://minecraft-heads.com/custom-heads/blocks/1117-terracotta-brown)
 * [Terracotta, Cyan](https://minecraft-heads.com/custom-heads/blocks/1118-terracotta-cyan)
-* [Terracotta, Glazed Black](https://minecraft-heads.com/custom-heads/blocks/21556-glazed-terracotta-black)
-* [Terracotta, Glazed Blue](https://minecraft-heads.com/custom-heads/blocks/21558-glazed-terracotta-blue)
-* [Terracotta, Glazed Brown](https://minecraft-heads.com/custom-heads/blocks/21552-glazed-terracotta-brown)
-* [Terracotta, Glazed Cyan](https://minecraft-heads.com/custom-heads/blocks/21546-glazed-terracotta-cyan)
-* [Terracotta, Glazed Gray](https://minecraft-heads.com/custom-heads/blocks/21555-glazed-terracotta-gray)
-* [Terracotta, Glazed Green](https://minecraft-heads.com/custom-heads/blocks/21547-glazed-terracotta-green)
-* [Terracotta, Glazed Light Blue](https://minecraft-heads.com/custom-heads/blocks/21545-glazed-terracotta-light-blue)
-* [Terracotta, Glazed Light Gray](https://minecraft-heads.com/custom-heads/blocks/21554-glazed-terracotta-light-gray)
-* [Terracotta, Glazed Lime](https://minecraft-heads.com/custom-heads/blocks/21548-glazed-terracotta-lime)
-* [Terracotta, Glazed Magenta](https://minecraft-heads.com/custom-heads/blocks/21543-glazed-terracotta-magenta)
-* [Terracotta, Glazed Orange](https://minecraft-heads.com/custom-heads/blocks/21550-glazed-terracotta-orange)
-* [Terracotta, Glazed Pink](https://minecraft-heads.com/custom-heads/blocks/21557-glazed-terracotta-pink)
-* [Terracotta, Glazed Purple](https://minecraft-heads.com/custom-heads/blocks/21544-glazed-terracotta-purple)
-* [Terracotta, Glazed Red](https://minecraft-heads.com/custom-heads/blocks/21551-glazed-terracotta-red)
-* [Terracotta, Glazed White](https://minecraft-heads.com/custom-heads/blocks/21553-glazed-terracotta-white)
-* [Terracotta, Glazed Yellow](https://minecraft-heads.com/custom-heads/blocks/21549-glazed-terracotta-yellow)
+* [Terracotta, Glazed, Black](https://minecraft-heads.com/custom-heads/blocks/21556-glazed-terracotta-black)
+* [Terracotta, Glazed, Blue](https://minecraft-heads.com/custom-heads/blocks/21558-glazed-terracotta-blue)
+* [Terracotta, Glazed, Brown](https://minecraft-heads.com/custom-heads/blocks/21552-glazed-terracotta-brown)
+* [Terracotta, Glazed, Cyan](https://minecraft-heads.com/custom-heads/blocks/21546-glazed-terracotta-cyan)
+* [Terracotta, Glazed, Gray](https://minecraft-heads.com/custom-heads/blocks/21555-glazed-terracotta-gray)
+* [Terracotta, Glazed, Green](https://minecraft-heads.com/custom-heads/blocks/21547-glazed-terracotta-green)
+* [Terracotta, Glazed, Light Blue](https://minecraft-heads.com/custom-heads/blocks/21545-glazed-terracotta-light-blue)
+* [Terracotta, Glazed, Light Gray](https://minecraft-heads.com/custom-heads/blocks/21554-glazed-terracotta-light-gray)
+* [Terracotta, Glazed, Lime](https://minecraft-heads.com/custom-heads/blocks/21548-glazed-terracotta-lime)
+* [Terracotta, Glazed, Magenta](https://minecraft-heads.com/custom-heads/blocks/21543-glazed-terracotta-magenta)
+* [Terracotta, Glazed, Orange](https://minecraft-heads.com/custom-heads/blocks/21550-glazed-terracotta-orange)
+* [Terracotta, Glazed, Pink](https://minecraft-heads.com/custom-heads/blocks/21557-glazed-terracotta-pink)
+* [Terracotta, Glazed, Purple](https://minecraft-heads.com/custom-heads/blocks/21544-glazed-terracotta-purple)
+* [Terracotta, Glazed, Red](https://minecraft-heads.com/custom-heads/blocks/21551-glazed-terracotta-red)
+* [Terracotta, Glazed, White](https://minecraft-heads.com/custom-heads/blocks/21553-glazed-terracotta-white)
+* [Terracotta, Glazed, Yellow](https://minecraft-heads.com/custom-heads/blocks/21549-glazed-terracotta-yellow)
 * [Terracotta, Gray](https://minecraft-heads.com/custom-heads/blocks/1119-terracotta-gray)
 * [Terracotta, Green](https://minecraft-heads.com/custom-heads/blocks/1120-terracotta-green)
 * [Terracotta, Light Blue](https://minecraft-heads.com/custom-heads/blocks/1049-terracotta-light-blue)
