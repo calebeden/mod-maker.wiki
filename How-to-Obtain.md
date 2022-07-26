@@ -65,7 +65,7 @@ Rabbit | .26 | .05 | Will drop depending on its variant. The Toast Rabbit is ava
 Ravager | .25 | .02 | 
 Salmon | .10 | .01 | 
 Sheep | .0175 | .0025 | Will drop depending on its color. The jeb_ Sheep is available in creative.
-Shulker | .05 | .01 | Will drop depending on its color.
+Shulker | .05 | .01 | Will drop depending on its color, if dyed by a Creative mode player.
 Silverfish | .05 | .01 | 
 Skeleton* | .005* | .001* | Based on Spider drop rates; can be crafted into custom player head and back
 Skeleton Horse | .20 | .05 | 
