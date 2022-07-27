@@ -470,7 +470,7 @@ The following is the list of available player heads and the source I used for th
   * [Gray](https://minecraft-heads.com/custom-heads/animals/7278-gray-horse)
   * [Dark Brown](https://minecraft-heads.com/custom-heads/animals/7279-dark-brown-horse)
 * Husk - Vanilla texture
-* [Illusioner](https://minecraft-heads.com/custom/humanoid/35706-illusioner)
+* [*Illusioner*](https://minecraft-heads.com/custom/humanoid/35706-illusioner)
 * [Iron Golem](https://minecraft-heads.com/custom-heads/humanoid/33179-iron-golem)
 * Llama
   * [White](https://minecraft-heads.com/custom-heads/animals/3931-llama-white)
@@ -478,8 +478,9 @@ The following is the list of available player heads and the source I used for th
   * [Light Gray](https://minecraft-heads.com/custom-heads/animals/3930-llama-light-gray)
   * [Creamy](https://minecraft-heads.com/custom-heads/animals/26964-llama-creamy)
 * [Magma Cube](https://minecraft-heads.com/custom/monsters/323-magma-cube)
-* [Mooshroom](https://minecraft-heads.com/custom/animals/22865-mooshroom-cow)
-  * [Brown Mooshroom](https://minecraft-heads.com/custom/animals/26552-brown-mooshroom)
+* Mooshroom
+  * [Red](https://minecraft-heads.com/custom/animals/22865-mooshroom-cow)
+  * [Brown ](https://minecraft-heads.com/custom/animals/26552-brown-mooshroom)
 * [Mule](https://minecraft-heads.com/custom-heads/animals/38016-mule)
 * [Ocelot](https://minecraft-heads.com/custom/animals/340-ocelot)
 * Panda
@@ -508,7 +509,7 @@ The following is the list of available player heads and the source I used for th
   * [Albino](https://minecraft-heads.com/custom-heads/animals/7275-killer-rabbit)
   * [Black](https://minecraft-heads.com/custom-heads/animals/6814-rabbit-black)
   * [Black and White](https://minecraft-heads.com/custom-heads/animals/6813-rabbit-black-white)
-  * [Cream](https://minecraft-heads.com/custom-heads/animals/3932-golden-rabbit)
+  * [Gold](https://minecraft-heads.com/custom-heads/animals/3932-golden-rabbit)
   * [Salt and Pepper](https://minecraft-heads.com/custom-heads/animals/3933-rabbit)
   * [*Toast*](https://minecraft-heads.com/custom-heads/animals/49680-toast-rabbit)
 * [Ravager](https://minecraft-heads.com/custom/monsters/28196-ravager)
@@ -549,6 +550,7 @@ The following is the list of available player heads and the source I used for th
   * [Magenta](https://minecraft-heads.com/custom-heads/monsters/6441-shulker-magenta)
   * [Pink](https://minecraft-heads.com/custom-heads/monsters/6439-shulker-pink)
 * [Silverfish](https://minecraft-heads.com/custom/animals/33730-silverfish)
+* Skeleton - Vanilla texture
 * [Skeleton Horse](https://minecraft-heads.com/custom/animals/6013-skeleton-horse)
 * [Slime](https://minecraft-heads.com/custom-heads/monsters/22210-slime)
 * [Snow Golem](https://minecraft-heads.com/custom/monsters/4378-minecraft-snow-golem)
@@ -586,7 +588,7 @@ The following is the list of available player heads and the source I used for th
     * [Jungle](https://minecraft-heads.com/custom-heads/humanoid/32846-nitwit-villager)
     * [Plains](https://minecraft-heads.com/custom/humanoid/32845-unemployed-villager-plains)
     * [Savanna](https://minecraft-heads.com/custom-heads/humanoid/32844-nitwit-villager)
-    * [Snowy](https://minecraft-heads.com/custom-heads/humanoid/29736-villager)
+    * [Snow](https://minecraft-heads.com/custom-heads/humanoid/29736-villager)
     * [Swamp](https://minecraft-heads.com/custom-heads/humanoid/29647-villager)
     * [Taiga](https://minecraft-heads.com/custom-heads/humanoid/32840-nitwit-villager)
 * [Vindicator](https://minecraft-heads.com/custom/humanoid/12358-vindicator)
@@ -597,6 +599,7 @@ The following is the list of available player heads and the source I used for th
   * Invulnerable Wither - Vanilla texture
 * [Wolf](https://minecraft-heads.com/custom-heads/animals/626-wolf)
 * [Zoglin](https://minecraft-heads.com/custom/animals/35932-zoglin)
+* Zombie - Vanilla texture
 * [Zombie Horse](https://minecraft-heads.com/custom/animals/2913-zombie-horse)
 * Zombie Villager (in Bedrock there is only the unemployed zombie villager, but the professions are available in creative still)
   * [Farmer](https://minecraft-heads.com/custom-heads/humanoid/31526-zombie-villager-farmer)
@@ -618,7 +621,7 @@ The following is the list of available player heads and the source I used for th
     * [Jungle](https://minecraft-heads.com/custom-heads/humanoid/32946-zombie-villager)
     * [Plains](https://minecraft-heads.com/custom-heads/humanoid/32951-zombie-villager)
     * [Savanna](https://minecraft-heads.com/custom-heads/humanoid/32947-zombie-villager)
-    * [Snowy](https://minecraft-heads.com/custom-heads/humanoid/32948-zombie-villager)
+    * [Snow](https://minecraft-heads.com/custom-heads/humanoid/32948-zombie-villager)
     * [Swamp](https://minecraft-heads.com/custom-heads/humanoid/32949-zombie-villager)
     * [Taiga](https://minecraft-heads.com/custom-heads/humanoid/32950-zombie-villager)
 * [Zombified Piglin](https://minecraft-heads.com/custom/monsters/35073-zombified-piglin)
