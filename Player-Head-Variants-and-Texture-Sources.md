@@ -213,7 +213,7 @@ The following is the list of available player heads and the source I used for th
 * [*Mushroom*](https://minecraft-heads.com/custom-heads/blocks/52957-inner-mushroom-block)
 * [Mushroom Block, Brown](https://minecraft-heads.com/custom-heads/blocks/29475-brown-mushroom-block)
 * [Mushroom Block, Red](https://minecraft-heads.com/custom-heads/blocks/29473-red-mushroom-block)
-* [Mushroom Stem Block](https://minecraft-heads.com/custom-heads/blocks/29474-mushroom-stem)
+* [Mushroom Stem](https://minecraft-heads.com/custom-heads/blocks/29474-mushroom-stem)
 * [Mycelium](https://minecraft-heads.com/custom-heads/blocks/17003-mycelium)
 * [Nether Bricks, Chiseled](https://minecraft-heads.com/custom-heads/blocks/35711-chiseled-nether-brick)
 * [Nether Bricks](https://minecraft-heads.com/custom-heads/blocks/29459-nether-bricks)
