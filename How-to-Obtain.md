@@ -61,10 +61,10 @@ Piglin Brute | .10 | .01 |
 Pillager | .025 | .005 | 
 Polar Bear | .20 | .05 | 
 Pufferfish | .15 | .01 | 
-Rabbit | .26 | .05 | Will drop depending on its variant. The Toast Rabbit is available in creative.
+Rabbit | .26 | .05 | Will drop depending on its variant. Toast Rabbits will always drop an item that you can craft with any color sheep head to make a Toast Rabbit Head (Although Toast part currently broken despite using same code I used for jeb_ Sheep).
 Ravager | .25 | .02 | 
 Salmon | .10 | .01 | 
-Sheep | .0175 | .0025 | Will drop depending on its color. The jeb_ Sheep is available in creative.
+Sheep | .0175 | .0025 | Will drop depending on its color. jeb_ Sheeps will always drop an item that you can craft with any color sheep head to make a jeb_ Sheep Head.
 Shulker | .05 | .01 | Will drop depending on its color, if dyed by a Creative mode player.
 Silverfish | .05 | .01 | 
 Skeleton* | .005* | .001* | Based on Spider drop rates; can be crafted into custom player head and back
